@@ -10,3 +10,6 @@ Was planning on using Kommunicate but my email was not a business email.
 
 ![](https://github.com/Nomthub/ChatBack4/blob/Doccie/sreenPic/Picture1.jpg)
 
+Started using React Native to link up with Dialogflow.
+
+![](https://github.com/Nomthub/ChatBack4/blob/main/sreenPic/Picture2.jpg)
